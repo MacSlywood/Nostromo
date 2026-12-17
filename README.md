@@ -68,6 +68,23 @@ Sur un clavier français, les touches de la rangée du haut donnent des symboles
 - Les signaux d'origine des Tartarus (surtout le V1) viennent de sources publiques et n'ont pas tous été vérifiés sur le matériel. Si une touche ne réagit pas comme prévu, ouvrez une *issue* en indiquant son numéro et ce qu'elle tape sans l'application.
 - Testé avec un Nostromo n52 sous macOS Golden Gate.
 
+## Installation rapide (sans compiler)
+
+Téléchargez `Nostromo.dmg` depuis la page [Releases](../../releases) (Apple silicon, macOS 13 ou plus récent).
+
+1. Ouvrez le DMG et glissez `Nostromo.app` dans le dossier **Applications**.
+2. Ouvrez l'application. macOS affichera un message indiquant qu'elle ne peut pas être vérifiée : c'est normal, elle n'est pas signée par un compte développeur Apple payant.
+3. Allez dans **Réglages Système → Confidentialité et sécurité**, descendez jusqu'au message concernant Nostromo, puis cliquez sur **Ouvrir quand même** et confirmez.
+4. Ajoutez Nostromo dans **Surveillance de l'entrée** et **Accessibilité** (voir « Autorisations »).
+
+Si vous préférez, vous pouvez retirer le blocage depuis le Terminal :
+
+```
+xattr -dr com.apple.quarantine /Applications/Nostromo.app
+```
+
+Le code source est entièrement public : vous pouvez le lire et compiler vous-même l'application (voir « Installation »), ce qui évite cet avertissement.
+
 ## Dépannage
 
 | Problème | Solution |
@@ -156,6 +173,23 @@ Note that the app's interface is currently in French. On a French keyboard, the 
 - **Karabiner-Elements** must be disabled for the pad in question, otherwise it takes priority over the app.
 - The default signals of the Tartarus pads (especially the V1) come from public sources and have not all been verified on real hardware. If a key does not behave as expected, open an *issue* with its number and what it types without the app.
 - Tested with a Nostromo n52 on macOS Golden Gate.
+
+## Quick install (no compiling)
+
+Download `Nostromo.dmg` from the [Releases](../../releases) page (Apple silicon, macOS 13 or later).
+
+1. Open the DMG and drag `Nostromo.app` into the **Applications** folder.
+2. Open the app. macOS will say it cannot be verified: this is expected, as it is not signed with a paid Apple developer account.
+3. Go to **System Settings → Privacy & Security**, scroll down to the message about Nostromo, click **Open Anyway** and confirm.
+4. Add Nostromo to **Input Monitoring** and **Accessibility** (see "Permissions").
+
+If you prefer, you can remove the block from Terminal:
+
+```
+xattr -dr com.apple.quarantine /Applications/Nostromo.app
+```
+
+The source code is fully public: you can read it and build the app yourself (see "Installation"), which avoids this warning.
 
 ## Troubleshooting
 
